@@ -41435,6 +41435,10 @@
   "mo-283633": {
    "date": "2026-12-01",
    "reason": "Mis-stated (patrol): Trivially true: the identity bimonad (identity monad and comonad, all structure maps and the distributive law equal to the identity) satisfies every law and preserves all limits and colimits; the statement needs a nontriviality condition or should state the classification."
+  },
+  "mo-96347": {
+   "date": "2026-12-01",
+   "reason": "Mis-stated (patrol): Only the free semigroup side case, where no two words collide: the entropy of n independent Bernoulli(p) choices, a textbook identity. The question is about walks where different words reach the same element, which is not encoded."
   }
  },
  "known": {
